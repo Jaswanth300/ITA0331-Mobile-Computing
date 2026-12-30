@@ -1,0 +1,16 @@
+# Local tooling & temporary artifacts
+plugin/
+plugin.zip
+*.o
+*.out
+**/cellular_sim
+
+# Python / R / Office temp files
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+~$*.docx
+~$*.xlsx
+.DS_Store
